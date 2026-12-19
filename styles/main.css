@@ -1,3 +1,4 @@
+@import url('https://cdn.jsdelivr.net/gh/gradetwo/shoujin@main/css/xuanhe-shoujin.css');
 * {
   margin: 0;
 }
@@ -2252,7 +2253,6 @@ body {
       cursor: zoom-out;
     }
 /* 宣和瘦金 Xuanhe Shoujin (2026-12-19) */
-@import url('https://cdn.jsdelivr.net/gh/gradetwo/shoujin@main/css/xuanhe-shoujin.css');
 body, p, li, td, th, input, textarea, select, button {
   font-family: 'Xuanhe Shoujin Text', 'Xuanhe Shoujin', 'Noto Serif SC', serif !important;
   font-feature-settings: "calt" 1, "kern" 1, "palt" 1;
