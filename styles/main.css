@@ -2254,11 +2254,13 @@ body {
     }
 /* 宣和瘦金 Xuanhe Shoujin (2026-12-19) */
 body, p, li, td, th, input, textarea, select, button {
-  font-family: 'Xuanhe Shoujin Text', 'Xuanhe Shoujin', 'Noto Serif SC', serif !important;
+  font-family: 'Xuanhe Shoujin', 'Noto Serif SC', serif !important;
+  font-weight: 500;
   font-feature-settings: "calt" 1, "kern" 1, "palt" 1;
 }
 h1, h2, h3, h4, h5, h6, .site-title, .post-title {
   font-family: 'Xuanhe Shoujin', 'Noto Serif SC', serif !important;
+  font-weight: 700;
   font-feature-settings: "calt" 1, "kern" 1, "palt" 1;
 }
 code, pre, kbd, samp { font-family: Consolas, 'Courier New', monospace !important; }
