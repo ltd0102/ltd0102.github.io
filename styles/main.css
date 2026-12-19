@@ -2264,3 +2264,5 @@ h1, h2, h3, h4, h5, h6, .site-title, .post-title {
   font-feature-settings: "calt" 1, "kern" 1, "palt" 1;
 }
 code, pre, kbd, samp { font-family: Consolas, 'Courier New', monospace !important; }
+html { font-size: 112.5% !important; }
+body { font-size: 1.125rem; line-height: 1.9; }
